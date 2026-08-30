@@ -1,0 +1,12 @@
+{
+  "annotations_audited": 2168,
+  "annotations_with_issues": 0,
+  "images_audited": 300,
+  "issue_counts": {},
+  "represented_categories": 77,
+  "selection_rule": "first 300 image records sorted by numeric image id",
+  "source_member": "annotations/instances_val2017.json",
+  "source_sha256": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268",
+  "source_url": "http://images.cocodataset.org/annotations/annotations_trainval2017.zip",
+  "total_issues": 0
+}
