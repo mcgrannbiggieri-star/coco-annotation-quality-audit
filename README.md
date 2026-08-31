@@ -2,6 +2,8 @@
 
 An **independent portfolio audit** showing how deterministic rules, traceable outputs, and explicit limitations can support computer-vision annotation QA.
 
+> **Publication context (August 2026):** This repository was published as part of a curated, privacy-safe portfolio release. Its GitHub creation date records the public release, not when every underlying task was performed.
+
 ## Verified audit scope
 
 | Evidence unit | Result |
@@ -52,4 +54,3 @@ The builder downloads the official archive from `images.cocodataset.org` when th
 ## License and data notice
 
 Original code and documentation are MIT-licensed. COCO annotations and identifiers remain subject to their original terms; see `THIRD_PARTY_NOTICES.md`.
-
