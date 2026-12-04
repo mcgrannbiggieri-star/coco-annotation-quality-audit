@@ -1,5 +1,7 @@
 # COCO Annotation Quality Audit
 
+> **Original project completed:** 2025.<br>**Public audit edition released:** August 31, 2026.
+
 An **independent portfolio audit** showing how deterministic rules, traceable outputs, and explicit limitations can support computer-vision annotation QA.
 
 > **Publication context (August 2026):** This repository was published as part of a curated, privacy-safe portfolio release. Its GitHub creation date records the public release, not when every underlying task was performed.
